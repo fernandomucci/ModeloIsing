@@ -62,4 +62,4 @@ s = copy(vcat(s₀...))
 seed!(4649)
 rng = default_rng()
 
-@benchmark MC.ising_update!(model_nnn, s, β_crit, 10^3, 8, rng)
+display(@benchmark MC.ising_update!(model_nnn, s, β_crit, 10^3, 8, rng))
